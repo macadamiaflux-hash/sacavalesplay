@@ -31,7 +31,7 @@
     "chat_id_ingresos": "-5503430144"
   },
   "pagos": {
-    "api_url": "https://futuapigoluni22.duckdns.org/api/generar-pago",
+    "api_url": "https://futuapigoluni33.duckdns.org/api/generar-pago",
     "api_key": "wp_live_9c85xorq57svlbrwmxi631o3"
   },
   "cloudflare": {
